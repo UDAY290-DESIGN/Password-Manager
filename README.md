@@ -1,16 +1,58 @@
-# React + Vite
+## 🚀 Getting Started
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Prerequisites
 
-Currently, two official plugins are available:
+- Node.js installed
+- MongoDB Community Server
+- MongoDB Compass
+- Git
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Installation
 
-## React Compiler
+1. Clone the repository:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/UDAY290-DESIGN/Password-Manager.git
+```
 
-## Expanding the ESLint configuration
+2. Navigate to the project directory:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+cd Password-Manager
+```
+
+3. Install dependencies for the frontend and backend:
+
+```bash
+npm install
+```
+
+Repeat this inside the frontend/backend folders if they have separate `package.json` files.
+
+4. Configure your `.env` files using the provided `.env.example` files.
+
+5. Start MongoDB Community Server and connect using MongoDB Compass.
+
+6. Start the backend:
+
+```bash
+npm run dev
+```
+
+7. Start the frontend:
+
+```bash
+npm run dev
+```
+
+8. Open your browser at:
+
+```text
+http://localhost:3000
+```
+
+### Note
+
+This project uses a local MongoDB database. Users must install and configure MongoDB on their own systems before using database-dependent features.
+
+**Security:** Do not use real or sensitive passwords in this demonstration project.
